@@ -1,4 +1,5 @@
 # Open-Platform
+<img width="1359" height="540" alt="image" src="https://github.com/user-attachments/assets/74882fe5-9872-4147-b6fc-6ad08641b0b7" />
 
 A modular foundation for creating extensible, developer-friendly software applications and distributed service integrations.
 
